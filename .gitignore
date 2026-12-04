@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+.arduino/
+.device-config.json
+build/
+work/
+__pycache__/
+*.pyc
+.DS_Store
+.rustup/
+target/
